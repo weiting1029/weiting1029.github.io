@@ -1,2 +1,13 @@
 url: "https://weiting1029.github.io"
 baseurl: ""
+
+# Build settings
+markdown: kramdown
+plugins:
+  - jekyll-email-protect
+
+collections:
+  - publications
+  - news
+  - showcase
+  - posts
