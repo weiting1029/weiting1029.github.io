@@ -1,10 +1,12 @@
 url: "https://weiting1029.github.io"
 baseurl: ""
+description: "Weiting Yi — Ph.D. student in Machine Learning at Georgia Tech working on Bayesian inverse problems, measure transport, and scientific machine learning."
 
 # Build settings
 markdown: kramdown
 plugins:
   - jekyll-email-protect
+  - jekyll-sitemap
 
 collections:
   - publications
