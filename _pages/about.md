@@ -7,7 +7,7 @@ permalink: /
 profile:
   align: right
   image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
+  image_circular: true # crops the image to make it circular
   more_info:
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
@@ -25,12 +25,10 @@ latest_posts:
 ---
 
 I am a Ph.D. student in Machine Learning at [Georgia Tech](https://www.gatech.edu/) in the [School of Computational Science and Engineering](https://cse.gatech.edu/), advised by
-[Prof. Elizabeth Qian](https://www.elizabethqian.com/). My research is on scalable Bayesian inference for high-dimensional
-dynamical systems.
+[Prof. Elizabeth Qian](https://www.elizabethqian.com/). 
 
-My interests include Bayesian inverse problems and data assimilation, measure transport for
-posterior sampling (normalizing flows, flow matching), and scientific machine learning
-(reduced-order modeling, operator learning).
+My research is on scalable Bayesian inference for high-dimensional
+dynamical systems. My interests include Bayesian inverse problems and data assimilation, measure transport for posterior sampling (normalizing flows, flow matching), and scientific machine learning (reduced-order modeling, operator learning).
 
 Before Georgia Tech, I worked as a research assistant at the University of Hong Kong with [Prof. Edwin Fong](https://edfong.github.io/).
 I received an M.Sc. in Statistical Science from the University of Oxford and a
