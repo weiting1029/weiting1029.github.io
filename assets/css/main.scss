@@ -36,19 +36,20 @@
 // Site customizations
 // -----------------------------------------------------------------------------
 
-// Smaller profile photo on the homepage (the theme default is 30% of the page width).
-@media (min-width: 576px) {
-  .profile {
-    width: 22%;
-  }
+// Profile photo sized in em, so it keeps the same size relative to the text on every
+// screen (the theme default is 30% of the page width). 12.5em is about 200px at the
+// default text size. Change this one number to make the photo bigger or smaller.
+.profile.float-right,
+.profile.float-left {
+  width: 12.5em;
+  max-width: 100%;
 }
 
-// On phones, show the photo centered at 60% of the screen width instead of full width.
+// On phones, center the photo above the bio instead of floating it beside the text.
 @media (max-width: 575.98px) {
   .profile.float-right,
   .profile.float-left {
     float: none !important;
-    width: 60%;
     margin: 0 auto 1rem;
   }
 }
