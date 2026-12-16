@@ -1,0 +1,96 @@
+cv:
+  name: Weiting Yi
+  label: Ph.D. Student in Machine Learning
+  email: wyi36@gatech.edu
+  location: Atlanta, GA
+
+  social_networks:
+    - network: GitHub
+      username: weiting1029
+
+  sections:
+    Education:
+      - institution: Georgia Institute of Technology
+        location: Atlanta, GA
+        area: Machine Learning
+        studyType: Ph.D.
+        start_date: 2024-08
+        end_date: present
+        highlights:
+          - "Advisor: Prof. Elizabeth Qian"
+          - "Qualifying Examination (Passed): Scalable Bayesian Filtering: Measure Transport, Dimension Reduction, and Surrogate Modeling"
+
+      - institution: University of Oxford
+        location: Oxford, England
+        area: Statistical Science
+        studyType: M.Sc.
+        start_date: 2021-10
+        end_date: 2022-09
+        highlights:
+          - "Advisor: Prof. Geoff Nicholls"
+          - "Dissertation: An Enhanced Emulation Framework for the Lorenz-96 Inverse Problem"
+
+      - institution: Erasmus University Rotterdam
+        location: Rotterdam, NL
+        area: Econometrics and Operations Research
+        studyType: B.Sc.
+        start_date: 2017-09
+        end_date: 2021-08
+        highlights:
+          - Minor in Computational Science and Engineering, Delft University of Technology
+
+    Experience:
+      - company: Georgia Institute of Technology
+        position: Graduate Research Assistant
+        location: Atlanta, GA
+        start_date: 2024-08
+        end_date: present
+        summary: "Scalable Bayesian inference for high-dimensional dynamical systems. Advisor: Prof. Elizabeth Qian."
+        highlights:
+          - Developed an inference-oriented reduced-order approach that lowers the cost of Bayesian posterior sampling (MCMC) for large-scale physics simulations.
+          - Cut posterior inference time from 5.2 hours to under 1 minute (about 400× faster) at about 1e-4 relative error on a nonlinear Burgers' equation benchmark.
+
+      - company: University of Hong Kong
+        position: Research Assistant
+        location: Hong Kong
+        start_date: 2023-09
+        end_date: 2024-06
+        summary: "Robust Bayesian inference under model misspecification. Advisor: Prof. Edwin Fong."
+        highlights:
+          - Developed computationally efficient full conformal prediction for Bayesian models using variational inference and importance sampling.
+          - Proposed an optimization-free approximate posterior bootstrap for simulation-based inference, combining the Bayesian bootstrap with ABC.
+
+      - company: Vrije Universiteit Amsterdam
+        position: Research Intern
+        location: Amsterdam, NL
+        start_date: 2020-07
+        end_date: 2020-09
+        summary: "Mitigating frequency violations in power grids via the Kuramoto model. Supervisor: Prof. Alessandro Zocca."
+
+    Talks:
+      - bullet: "_Inference-Oriented Model Reduction for Nonlinear Bayesian Smoothing Problems_, minisymposium talk, SIAM Conference on Mathematics of Data Science (MDS26), Salt Lake City, UT, Nov. 2026"
+      - bullet: "_Inference-Oriented Model Reduction for Nonlinear Bayesian Smoothing Problems_, contributed talk, Maths4DL Summer School, University of Cambridge, Aug. 2026"
+      - bullet: "_Inference-Oriented Model Reduction for Nonlinear Bayesian Smoothing Problems_, contributed talk, Young Mathematicians in Model Order Reduction, Virginia Tech, May 2026"
+
+    Honors and Awards:
+      - title: SIAM Student Travel Award
+        date: 2026
+        awarder: SIAM Conference on Mathematics of Data Science
+
+      - title: Travel Award
+        date: 2026
+        awarder: Maths4DL Summer School, University of Cambridge
+
+      - title: First-Year Cum Laude Award (top 2%)
+        date: 2018
+        awarder: Erasmus University Rotterdam
+
+    Skills:
+      - name: Programming
+        keywords: "Python (JAX, PyTorch, NumPyro, PyMC, NumPy, SciPy), R, MATLAB"
+
+      - name: Probabilistic ML & Uncertainty Quantification
+        keywords: "MCMC (HMC/NUTS), variational inference, importance sampling, Gaussian processes, simulation-based inference, conformal prediction, normalizing flows, flow matching, diffusion models"
+
+      - name: Scientific ML
+        keywords: "Reduced-order modeling (POD, balanced truncation, DEIM), likelihood-informed dimension reduction, operator learning, ensemble Kalman methods"
