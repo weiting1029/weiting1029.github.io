@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://weiting1029.github.io/sitemap.xml
