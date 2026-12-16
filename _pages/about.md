@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Ph.D. Student  · Georgia Institute of Technology
+# subtitle: Ph.D. Student  · Georgia Institute of Technology
 
 profile:
   align: right
