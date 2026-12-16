@@ -24,13 +24,14 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a Ph.D. student in Machine Learning at [Georgia Tech](https://www.gatech.edu/) in the [School of Computational Science and Engineering](https://cse.gatech.edu/), advised by
-[Prof. Elizabeth Qian](https://www.elizabethqian.com/). Before Georgia Tech, I worked as a research assistant at the University of Hong Kong with [Prof. Edwin Fong](https://edfong.github.io/). I received an M.Sc. in Statistics from the University of Oxford and a
-B.Sc. in Econometrics from Erasmus University Rotterdam.
+I am a Ph.D. student in Machine Learning at [Georgia Tech](https://www.gatech.edu/) in the [School of Computational Science and Engineering](https://cse.gatech.edu/), advised by [Prof. Elizabeth Qian](https://www.elizabethqian.com/). My research develops scalable and robust uncertainty quantification methods for large-scale physical systems, drawing on computational mathematics, statistics, and machine learning.
 
-My research develops scalable and robust uncertainty quantification methods for large-scale physical systems, drawing on computational mathematics, statistics, and machine learning. Key areas include:
+My research interests include:
+
 - **Uncertainty quantification:** Bayesian inference and conformal prediction
-- **Efficient approximation:** dimension reduction, reduced-order modeling, and transport-based sampling
+- **Scalable computation:** dimension reduction, reduced-order modeling, and transport-based sampling
 - **Downstream tasks:** data assimilation and rare-event sampling
 
+
+Before joining Georgia Tech, I worked as a research assistant with [Prof. Edwin Fong](https://edfong.github.io/) at the University of Hong Kong, where I studied model misspecification in Bayesian inference. I received an M.Sc. in Statistics from the [University of Oxford](https://www.ox.ac.uk/) and a B.Sc. in Econometrics from [Erasmus University Rotterdam](https://www.eur.nl/en).
 
