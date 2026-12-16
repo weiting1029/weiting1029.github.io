@@ -33,7 +33,7 @@ My work focuses on:
 
 - Uncertainty quantification: Bayesian inference and conformal prediction
 - Efficient approximation: Dimension reduction and reduced-order modeling
-- Scientific applications: Data assimilation and rare-event sampling
+- Downstream tasks: Data assimilation and rare-event sampling
 
 Before Georgia Tech, I worked as a research assistant at the University of Hong Kong with [Prof. Edwin Fong](https://edfong.github.io/).
 I received an M.Sc. in Statistical Science from the University of Oxford and a
