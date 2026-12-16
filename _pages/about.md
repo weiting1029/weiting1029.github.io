@@ -24,7 +24,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a Ph.D. student in Machine Learning at the Georgia Tehch in the School of Computational Science and Engineering, advised by
+I am a Ph.D. student in Machine Learning at [Georgia Tech](https://www.gatech.edu/) in the [School of Computational Science and Engineering](https://cse.gatech.edu/), advised by
 [Prof. Elizabeth Qian](https://www.elizabethqian.com/). My research is on scalable Bayesian inference for high-dimensional
 dynamical systems.
 
