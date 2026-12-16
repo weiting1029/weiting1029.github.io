@@ -30,10 +30,9 @@ I am a Ph.D. student in Machine Learning at [Georgia Tech](https://www.gatech.ed
 My research develops scalable and robust uncertainty quantification methods for large-scale physical systems, drawing on computational mathematics, statistics, and machine learning.
 
 My work focuses on:
-
-- Uncertainty quantification: Bayesian inference and conformal prediction
-- Efficient approximation: Dimension reduction and reduced-order modeling
-- Downstream tasks: Data assimilation and rare-event sampling
+- **Uncertainty quantification:** Bayesian inference and conformal prediction
+- **Efficient approximation:** Dimension reduction and reduced-order modeling
+- **Downstream tasks:** Data assimilation and rare-event sampling
 
 Before Georgia Tech, I worked as a research assistant at the University of Hong Kong with [Prof. Edwin Fong](https://edfong.github.io/).
 I received an M.Sc. in Statistical Science from the University of Oxford and a
