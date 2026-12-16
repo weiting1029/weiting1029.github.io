@@ -37,11 +37,11 @@
 // -----------------------------------------------------------------------------
 
 // Profile photo sized in em, so it keeps the same size relative to the text on every
-// screen (the theme default is 30% of the page width). 12.5em is about 200px at the
+// screen (the theme default is 30% of the page width). 15em is about 240px at the
 // default text size. Change this one number to make the photo bigger or smaller.
 .profile.float-right,
 .profile.float-left {
-  width: 12.5em;
+  width: 15em;
   max-width: 100%;
 }
 
