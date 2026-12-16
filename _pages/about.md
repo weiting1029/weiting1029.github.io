@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Ph.D. Student in Machine Learning · School of Computational Science and Engineering · Georgia Institute of Technology
+subtitle: Ph.D. Student  · Georgia Institute of Technology
 
 profile:
   align: right
@@ -24,7 +24,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a Ph.D. student in Machine Learning at the Georgia Institute of Technology, advised by
+I am a Ph.D. student in Machine Learning at the Georgia Tehch in the School of Computational Science and Engineering, advised by
 [Prof. Elizabeth Qian](https://www.elizabethqian.com/). My research is on scalable Bayesian inference for high-dimensional
 dynamical systems.
 
