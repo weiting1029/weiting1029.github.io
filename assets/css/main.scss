@@ -70,3 +70,9 @@
   object-fit: cover;
   object-position: 50% 35%;
 }
+
+// Homepage title: show the whole name in bold, not just the first name. Only the
+// homepage title contains the bold first-name span, so other page titles stay as they are.
+.post-title:has(> .font-weight-bold) {
+  font-weight: bold;
+}
