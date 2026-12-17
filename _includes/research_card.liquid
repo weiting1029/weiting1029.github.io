@@ -1,0 +1,30 @@
+{% comment %}
+  One project card on the research page.
+  - featured: true  -> highlighted card with a larger title
+  - label           -> small line above the title
+  - card_meta       -> list of {prefix, text, url} shown as a compact row under the summary;
+                       "prefix" (e.g. "With") goes in front of "text", inside the same link;
+                       "text" may use Markdown, e.g. _Journal Name_ for italics
+  The title's link covers the whole card, so clicking anywhere opens the
+  project page; links in the meta row sit above it and stay clickable.
+{% endcomment %}
+{% if project.redirect %}{% assign project_url = project.redirect %}{% else %}{% assign project_url = project.url | relative_url %}{% endif %}
+<div class="col">
+  <div class="card h-100 hoverable{% if project.featured %} featured{% endif %}">
+    {% if project.img %}
+      {% include figure.liquid loading="eager" path=project.img sizes="600px" alt="project thumbnail" class="card-img-top" %}
+    {% endif %}
+    <div class="card-body">
+      {% if project.label %}<p class="card-label">{{ project.label }}</p>{% endif %}
+      <h2 class="card-title"><a href="{{ project_url }}" class="stretched-link">{{ project.title }}</a></h2>
+      <p class="card-text">{{ project.description }}</p>
+      {% if project.card_meta %}
+        <p class="card-meta">
+          {% for item in project.card_meta %}
+            {% if item.url %}<a href="{{ item.url | relative_url }}">{% if item.prefix %}{{ item.prefix }} {% endif %}{{ item.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}</a>{% else %}<span>{% if item.prefix %}{{ item.prefix }} {% endif %}{{ item.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}</span>{% endif %}{% unless forloop.last %}<span class="sep">·</span>{% endunless %}
+          {% endfor %}
+        </p>
+      {% endif %}
+    </div>
+  </div>
+</div>

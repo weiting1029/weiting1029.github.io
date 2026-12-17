@@ -3,13 +3,17 @@ layout: about
 title: about
 tab_title: about | Weiting Yi # text shown in the browser tab for this page
 permalink: /
+# Shown next to the name at the top of the page (HTML; each <span> is one item, separated by a dot).
+title_note: >
+  <span>Ph.D. Student at Georgia Tech</span>
+  <span><a href="mailto:wyi36@gatech.edu">wyi36@gatech.edu</a></span>
 # subtitle: Machine Learning Ph.D. Student  · Georgia Institute of Technology
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
-  more_inf:
+  more_info: # text under the photo (HTML), e.g. <p>…</p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page

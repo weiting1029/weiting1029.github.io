@@ -7,38 +7,50 @@ nav_order: 3
 ---
 
 <!--
-One section per project, newest first. To add a project, copy a section
-(from its "##" heading down to the "---" line) and edit it.
+How this page works:
+- Research areas, their order and their intro sentences are in _data/research_areas.yml.
+- Each project is one file in the _projects/ folder. Its card shows the
+  "label", "title", "description" and optional "img" from the file's front
+  matter; clicking the card opens the full project page.
+- "featured: true" gives a project a highlighted card at the top of its area.
+- "previous_work: true" moves a project under an "Earlier research" heading.
+- "card_meta" adds a row of short items (optionally linked) under the
+  card's summary.
+- Cards are full width; a group switches to two columns once it has two or
+  more projects.
+- A project's "category" must match an area's "name"; "importance" orders
+  projects within an area (1 comes first).
 -->
 
-## Inference-Oriented Model Reduction for Nonlinear Bayesian Smoothing Problems
-
-In collaboration with [Prof. Elizabeth Qian](https://www.elizabethqian.com/) 
-
-**Keywords:** Bayesian Inference · Reduced-Order Modeling · Data Assimilation
-
-We consider the Bayesian smoothing problem of inferring the initial condition of a nonlinear dynamical system from noisy measurements collected after the initial time. Sampling-based inference tools such as MCMC for this problem require repeated forward simulations for different initial conditions, making inference intractable for high-dimensional dynamical systems due to the compounding challenges of the high number of samples required to characterize the high-dimensional posterior (the curse of dimensionality) and the expense of the high-dimensional forward simulation. 
-
-Likelihood-informed subspace (LIS) dimension reduction approaches mitigate the curse of dimensionality by inferring a reduced representation of the unknown parameter in a low-dimensional subspace spanned by directions that are most informed (relative to their prior uncertainty) by the data. 
-
-To further reduce costs and enable inference for large-scale nonlinear dynamical systems, we propose an **inference-oriented  model reduction** approach that uses the LIS to obtain a low-dimensional dynamical system that enables cheap approximation of the high-dimensional forward model.
-
-**Paper:** manuscript in preparation.
-
-**Talks:**
-
-- [SIAM Conference on Mathematics of Data Science (MDS26)](https://www.siam.org/conferences-events/siam-conferences/mds26/), Salt Lake City, Nov. 2026 (minisymposium talk)
-- [Maths4DL Summer School](https://maths4dl.github.io/summerSchool/), University of Cambridge, Aug. 2026
-- [Young Mathematicians in Model Order Reduction](https://seminar.math.vt.edu/ymmor/), Virginia Tech, May 2026
-
----
-
-## An Enhanced Generalised Emulation Framework for the Lorenz-96 Inverse Problem
-
-M.Sc. dissertation,  supervised by [Prof. Geoff Nicholls](https://www.stats.ox.ac.uk/~nicholls/), University of Oxford
-
-**Keywords:** Bayesian Inference · Ensemble Kalman Methods · Reduced-Order Modeling 
-
-This project proposes a hybrid emulator that combines physics-based multiscale modeling with Gaussian process surrogates to accelerate MCMC posterior inference in the Lorenz-96 model, a high-dimensional chaotic atmospheric model. The emulator is trained within a Calibrate–Emulate–Sample pipeline, using an ensemble Kalman sampler to generate its training data. On Lorenz-96, the hybrid emulator outperforms a purely data-driven Gaussian process emulator.
-
----
+<div class="projects">
+{% for area in site.data.research_areas %}
+  <a id="{{ area.name | slugify }}" href=".#{{ area.name | slugify }}">
+    <h2 class="category">{{ area.name }}</h2>
+  </a>
+  {% if area.intro %}<div class="area-intro">{{ area.intro | markdownify }}</div>{% endif %}
+  {% assign area_projects = site.projects | where: "category", area.name | sort: "importance" %}
+  {% assign featured = area_projects | where: "featured", true %}
+  {% assign current = area_projects | where_exp: "p", "p.featured != true" | where_exp: "p", "p.previous_work != true" %}
+  {% assign previous = area_projects | where: "previous_work", true %}
+  {% for group in (1..2) %}
+    {% if group == 1 %}
+      {% assign group_projects = current %}
+      {% assign spotlight = featured %}
+    {% else %}
+      {% assign group_projects = previous %}
+      {% assign spotlight = "" | split: "" %}
+      {% if previous.size > 0 %}<h3 class="project-group">Earlier research</h3>{% endif %}
+    {% endif %}
+    {% for project in spotlight %}
+      <div class="row row-cols-1">{% include research_card.liquid %}</div>
+    {% endfor %}
+    {% if group_projects.size > 0 %}
+    <div class="row row-cols-1{% if group_projects.size > 1 %} row-cols-md-2{% endif %}">
+      {% for project in group_projects %}
+        {% include research_card.liquid %}
+      {% endfor %}
+    </div>
+    {% endif %}
+  {% endfor %}
+{% endfor %}
+</div>

@@ -83,17 +83,190 @@
   font-weight: bold !important;
 }
 
-// Contact icons at the bottom of the homepage: about 12% smaller than the theme's 4rem.
+// Contact icons at the bottom of the homepage: about 22% smaller than the theme's 4rem.
 .social .contact-icons {
-  font-size: 3.5rem;
+  font-size: 3.1rem;
 
   a img {
-    width: 2.8rem;
-    height: 2.8rem;
+    width: 2.48rem;
+    height: 2.48rem;
   }
 
   a svg {
-    width: 3.06rem;
-    height: 3.5rem;
+    width: 2.71rem;
+    height: 3.1rem;
+  }
+}
+
+// Research page: project cards grouped by research area.
+.projects {
+  h2.category {
+    color: var(--global-text-color);
+    font-weight: 400;
+    text-align: left;
+  }
+  .area-intro {
+    margin-bottom: 1.25rem;
+  }
+  // "Previous work" heading between groups of cards.
+  h3.project-group {
+    font-size: 0.85rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--global-text-color-light);
+    margin: 1.25rem 0 0.75rem;
+  }
+  .col {
+    padding-bottom: 1rem;
+  }
+  .card {
+    box-shadow: none;
+    border: 1px solid var(--global-divider-color);
+    &:hover {
+      border-color: var(--global-text-color-light);
+    }
+  }
+  .card-body {
+    padding: 1.25rem 1.5rem;
+  }
+  .card-title {
+    font-size: 1.15rem;
+    font-weight: 600;
+    line-height: 1.35;
+    margin-bottom: 0.5rem;
+    a {
+      color: var(--global-text-color);
+    }
+  }
+  .card-text {
+    font-weight: 300; // same as the theme's body text
+    color: var(--global-text-color);
+    margin-bottom: 0;
+  }
+  // Small line above a card's title, e.g. "Ph.D. research · submitted".
+  .card-label {
+    font-size: 0.78rem;
+    font-weight: 300;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--global-text-color-light);
+    margin-bottom: 0.4rem;
+  }
+  // Compact row of collaborator / status / links under a card's summary.
+  .card-meta {
+    font-size: 0.85rem;
+    color: var(--global-text-color-light);
+    margin: 0.75rem 0 0;
+    a {
+      position: relative; // above the title's card-wide link
+      z-index: 2;
+      em {
+        color: inherit; // italic journal names keep the link color
+      }
+    }
+    span {
+      color: var(--global-text-color-light);
+    }
+    .sep {
+      color: var(--global-text-color-light);
+    }
+    .sep {
+      margin: 0 0.45rem;
+    }
+  }
+  // Compact cards (not featured): tighter padding, meta row closer to the summary.
+  .card:not(.featured) {
+    .card-body {
+      padding: 1rem 1.5rem;
+    }
+    .card-meta {
+      margin-top: 0.5rem;
+    }
+  }
+  // Featured project: accent bar on the left, slightly larger title.
+  .card.featured {
+    border-left: 3px solid var(--global-theme-color);
+    .card-label {
+      color: var(--global-theme-color);
+    }
+    .card-title {
+      font-size: 1.4rem;
+    }
+    .card-text {
+      font-size: 1rem;
+    }
+  }
+}
+
+// Collaboration / dissertation line under a project page's title.
+.project-meta {
+  color: var(--global-text-color-light);
+  font-style: italic;
+}
+
+// Text under the homepage photo: normal font, centered, one item per line.
+.profile .more-info {
+  font-family: "Roboto Slab", serif; // already loaded by the theme
+  font-weight: 300;
+  font-size: 0.95rem;
+  text-align: center;
+  margin-top: 0.6rem;
+  p {
+    display: block;
+    margin: 0 0 0.15rem;
+  }
+  a {
+    color: var(--global-text-color); // not the pink link color
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+// Homepage title row: name, then title_note (position · email) on the same line.
+.post-header:has(> .title-row) {
+  margin-bottom: 1.75rem; // space between the name row and the bio
+  .desc:empty {
+    display: none;
+  }
+}
+.post-header .title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 1.25rem;
+  row-gap: 0.25rem;
+  .post-title {
+    margin-bottom: 0;
+  }
+  .title-note {
+    font-family: "Roboto Slab", serif;
+    font-weight: 300;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    min-width: 0; // may shrink and wrap on narrow screens
+    overflow-wrap: anywhere;
+    // One row, items separated by a dot.
+    span + span::before {
+      content: "·";
+      margin: 0 0.5rem 0 0.25rem; // the source's space between items adds the rest on the left
+      color: var(--global-text-color-light);
+    }
+    a {
+      color: var(--global-text-color);
+      &:hover {
+        color: var(--global-hover-color); // same hover color as other links
+        text-decoration: none;
+      }
+    }
+  }
+}
+
+// On phones: name on the first line, position · email on the second.
+@media (max-width: 575.98px) {
+  .post-header .title-row {
+    flex-direction: column;
+    align-items: flex-start;
   }
 }

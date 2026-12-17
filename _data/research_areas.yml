@@ -1,0 +1,7 @@
+# Research areas on the research page, in display order.
+# A project joins an area when its "category" (in _projects/) matches "name" exactly.
+# "intro" is Markdown. Keep it indented under "intro: |"; leave a blank line
+# before a list.
+- name: Reduced-Order Modeling for Bayesian Inverse Problems
+  intro: |
+    Bayesian inference for nonlinear dynamical systems is often limited by high-dimensional parameter spaces and expensive forward simulations. I develop reduced-order and surrogate modeling methods that make MCMC-based inference tractable for high-dimensional systems.
