@@ -13,9 +13,13 @@ One section per project, newest first. To add a project, copy a section
 
 ## Inference-Oriented Model Reduction for Nonlinear Bayesian Smoothing Problems
 
-_With [Prof. Elizabeth Qian](https://www.elizabethqian.com/) · Georgia Tech · 2024–present_
+In collaboration with [Prof. Elizabeth Qian](https://www.elizabethqian.com/) 
 
-Bayesian smoothing estimates the state of a dynamical system over a time window from noisy observations, and sampling its posterior with Markov chain Monte Carlo (MCMC) requires many runs of the underlying physics simulation. For large-scale simulations, this cost quickly becomes prohibitive. This project develops an inference-oriented reduced-order modeling approach that reduces the computational cost of Bayesian posterior sampling for large-scale physics simulations.
+**Keywords:** Bayesian inference \| Reduced-Order Modeling \| Data Assimilation
+
+We consider the Bayesian smoothing problem of inferring the initial condition of a nonlinear dynamical system from noisy measurements collected after the initial time. Sampling-based inference tools such as MCMC for this problem require repeated forward simulations for different initial conditions, making inference intractable for high-dimensional dynamical systems due to the compounding challenges of the high number of samples required to characterize the high-dimensional posterior (the curse of dimensionality) and the expense of the high-dimensional forward simulation. Likelihood-informed subspace (LIS) dimension reduction approaches mitigate the curse of dimensionality by inferring a reduced representation of the unknown parameter in a low-dimensional subspace spanned by directions that are most informed (relative to their prior uncertainty) by the data. However, dimension reduction approaches alone still require evaluations of the expensive high-dimensional forward model for parameter samples taken from the low-dimensional LIS.
+
+To further reduce costs and enable inference for large-scale nonlinear dynamical systems, we propose an _inference-oriented_ projection-based model reduction approach that uses the LIS to obtain a low-dimensional dynamical system that enables cheap approximation of the high-dimensional forward model. Numerical experiments on a Burgers' equation smoothing problem demonstrate that our proposed approach reduces posterior sampling wall time by an order of magnitude relative to dimension reduction alone, with order-of-magnitude lower error than state-of-the-art POD-based reduced models.
 
 - On a nonlinear Burgers' equation benchmark, posterior inference time drops from 5.2 hours with full-order MCMC to under 1 minute (about 400× faster), while matching accuracy at about 10<sup>−4</sup> relative error.
 - The end-to-end pipeline (PDE solvers, surrogate construction and MCMC sampling) is implemented in JAX, PyTorch and NumPyro.
