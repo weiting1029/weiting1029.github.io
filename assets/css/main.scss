@@ -225,6 +225,8 @@
 }
 
 // Homepage title row: name | pink bar | two-line block (position, email).
+// Hierarchy: name (largest, boldest) > position (medium) > email (regular, muted);
+// the bar is the only persistent accent color.
 .post-header:has(> .title-row) {
   margin-bottom: 1.75rem; // space between the name row and the bio
   .desc:empty {
@@ -234,13 +236,16 @@
 .post-header .title-row {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
-  column-gap: 1.25rem;
+  align-items: stretch; // the bar runs the full height of the name
+  column-gap: 1.6rem; // ~26px from the name to the bar
   row-gap: 0.5rem;
   .post-title {
     margin-bottom: 0;
   }
   .title-note {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; // two lines centered against the name
     font-family: inherit;
     font-weight: 300;
     font-size: 0.9rem;
@@ -248,24 +253,44 @@
     min-width: 0; // may shrink and wrap on narrow screens
     overflow-wrap: anywhere;
     border-left: 2px solid var(--global-theme-color); // the vertical separator
-    padding-left: 1rem;
+    padding-left: 1.6rem; // ~26px from the bar to the text
     span {
       display: block; // one item per line
     }
+    span:first-child {
+      font-weight: 500; // position: medium weight
+      color: #222;
+    }
     a {
-      color: var(--global-text-color);
+      font-family: "Roboto Slab", serif; // the email, in the theme's serif font
+      font-weight: 400;
+      color: #555; // muted
       &:hover {
-        color: var(--global-hover-color); // same hover color as other links
+        color: var(--global-hover-color); // accent only on hover
         text-decoration: none;
       }
     }
   }
 }
 
-// On phones: the name on top, the block (with its bar) below it.
+// Dark mode: the same hierarchy in light grays (#222 / #555 would vanish on the dark background).
+html[data-theme="dark"] .post-header .title-row .title-note {
+  span:first-child {
+    color: #e0e0e0;
+  }
+  a:not(:hover) {
+    color: #a0a0a0;
+  }
+}
+
+// On phones: no bar; the two lines sit directly under the name.
 @media (max-width: 575.98px) {
   .post-header .title-row {
     flex-direction: column;
     align-items: flex-start;
+    .title-note {
+      border-left: 0;
+      padding-left: 0;
+    }
   }
 }
