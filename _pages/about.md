@@ -33,8 +33,9 @@ My specific research interests include:
 - **Scalable computation:** dimension reduction, reduced-order modeling, and transport-based sampling
 - **Scientific and engineering tasks:** data assimilation and rare-event sampling
 
+I am also interested in applying these methods to safety-critical problems in autonomous systems.
 
-Before joining Georgia Tech, I worked as a research assistant with [Prof. Edwin Fong](https://edfong.github.io/) at the [University of Hong Kong](https://www.hku.hk/), where I worked on **model misspecification in Bayesian inference**. I received an M.Sc. in Statistics from the [University of Oxford](https://www.ox.ac.uk/) and a B.Sc. in Econometrics from [Erasmus University Rotterdam](https://www.eur.nl/en).
+Before joining Georgia Tech, I worked as a research assistant with [Prof. Edwin Fong](https://edfong.github.io/) at the [University of Hong Kong](https://www.hku.hk/), where I studied **model misspecification in Bayesian inference**. I received an M.Sc. in Statistics from the [University of Oxford](https://www.ox.ac.uk/) and a B.Sc. in Econometrics from [Erasmus University Rotterdam](https://www.eur.nl/en).
 
 
-Before joining Georgia Tech, I received my M.Sc. in Statistics from the [University of Oxford](https://www.ox.ac.uk/) and B.Sc. in Econometrics from [Erasmus University Rotterdam](https://www.eur.nl/en).
+<!-- Before joining Georgia Tech, I received my M.Sc. in Statistics from the [University of Oxford](https://www.ox.ac.uk/) and B.Sc. in Econometrics from [Erasmus University Rotterdam](https://www.eur.nl/en). -->
