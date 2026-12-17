@@ -21,9 +21,6 @@ We consider the Bayesian smoothing problem of inferring the initial condition of
 
 To further reduce costs and enable inference for large-scale nonlinear dynamical systems, we propose an _inference-oriented_ projection-based model reduction approach that uses the LIS to obtain a low-dimensional dynamical system that enables cheap approximation of the high-dimensional forward model. Numerical experiments on a Burgers' equation smoothing problem demonstrate that our proposed approach reduces posterior sampling wall time by an order of magnitude relative to dimension reduction alone, with order-of-magnitude lower error than state-of-the-art POD-based reduced models.
 
-- On a nonlinear Burgers' equation benchmark, posterior inference time drops from 5.2 hours with full-order MCMC to under 1 minute (about 400× faster), while matching accuracy at about 10<sup>−4</sup> relative error.
-- The end-to-end pipeline (PDE solvers, surrogate construction and MCMC sampling) is implemented in JAX, PyTorch and NumPyro.
-
 **Paper:** manuscript in preparation.
 
 **Talks:**
