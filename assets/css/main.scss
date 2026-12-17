@@ -45,6 +45,16 @@
   max-width: 100%;
 }
 
+// Keep the bio in one column beside the photo, so lines don't widen after passing the
+// bottom of the photo. (A new block formatting context sits next to a float instead of
+// wrapping under it.)
+@media (min-width: 576px) {
+  .profile.float-right ~ .clearfix,
+  .profile.float-left ~ .clearfix {
+    display: flow-root;
+  }
+}
+
 // On phones, center the photo above the bio instead of floating it beside the text.
 @media (max-width: 575.98px) {
   .profile.float-right,
