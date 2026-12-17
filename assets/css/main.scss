@@ -76,3 +76,24 @@
 .post-title:has(> .font-weight-bold) {
   font-weight: bold;
 }
+
+// Navbar name on other pages: also bold for the whole name, matching the homepage title.
+// The theme marks it "lighter" with !important, so this needs !important too.
+.navbar .navbar-brand.title.font-weight-lighter {
+  font-weight: bold !important;
+}
+
+// Contact icons at the bottom of the homepage: about 12% smaller than the theme's 4rem.
+.social .contact-icons {
+  font-size: 3.5rem;
+
+  a img {
+    width: 2.8rem;
+    height: 2.8rem;
+  }
+
+  a svg {
+    width: 3.06rem;
+    height: 3.5rem;
+  }
+}

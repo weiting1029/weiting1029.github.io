@@ -1,9 +1,9 @@
 ---
 layout: about
 title: about
-tab_title: Weiting Yi # text shown in the browser tab for this page
+tab_title: about | Weiting Yi # text shown in the browser tab for this page
 permalink: /
-# subtitle: Ph.D. Student  · Georgia Institute of Technology
+# subtitle: Machine Learning Ph.D. Student  · Georgia Institute of Technology
 
 profile:
   align: right
@@ -25,14 +25,15 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a Ph.D. student in Machine Learning at [Georgia Tech](https://www.gatech.edu/) in the [School of Computational Science and Engineering](https://cse.gatech.edu/), advised by [Prof. Elizabeth Qian](https://www.elizabethqian.com/). My research develops scalable and robust uncertainty quantification methods for large-scale physical systems using tools from computational mathematics, statistics, and machine learning.
+I am a Ph.D. student in Machine Learning at [Georgia Tech](https://www.gatech.edu/) in the [School of Computational Science and Engineering](https://cse.gatech.edu/), advised by [Prof. Elizabeth Qian](https://www.elizabethqian.com/). 
 
-My specific research interests include:
+
+My research develops scalable and robust uncertainty quantification methods for large-scale physical systems using tools from computational mathematics, statistics, and machine learning. My specific research interests include:
 - **Uncertainty quantification:** Bayesian inference, conformal prediction
 - **Scalable computation:** dimension reduction, reduced-order modeling, transport&#8209;based sampling
 - **Scientific and engineering tasks:** data assimilation, rare-event sampling
 
-Before joining Georgia Tech, I received an M.Sc. in Statistics from the [University of Oxford](https://www.ox.ac.uk/) and a B.Sc. in Econometrics from [Erasmus University Rotterdam](https://www.eur.nl/en).
+Before joining Georgia Tech, I received my M.Sc. in Statistics from the [University of Oxford](https://www.ox.ac.uk/) and B.Sc. in Econometrics from [Erasmus University Rotterdam](https://www.eur.nl/en).
 
 
 <!-- Before joining Georgia Tech, I received my M.Sc. in Statistics from the [University of Oxford](https://www.ox.ac.uk/) and B.Sc. in Econometrics from [Erasmus University Rotterdam](https://www.eur.nl/en). -->
