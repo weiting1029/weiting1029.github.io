@@ -207,7 +207,7 @@
 
 // Text under the homepage photo: normal font, centered, one item per line.
 .profile .more-info {
-  font-family: "Roboto Slab", serif; // already loaded by the theme
+  font-family: inherit;
   font-weight: 300;
   font-size: 0.95rem;
   text-align: center;
@@ -241,7 +241,7 @@
     margin-bottom: 0;
   }
   .title-note {
-    font-family: "Roboto Slab", serif;
+    font-family: inherit;
     font-weight: 300;
     font-size: 0.9rem;
     line-height: 1.4;
