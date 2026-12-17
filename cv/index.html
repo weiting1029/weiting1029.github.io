@@ -49,7 +49,17 @@ ninja.data = [{
           section: "News",},{id: "news-i-gave-a-minisymposium-talk-on-our-work-inference-oriented-model-reduction-for-nonlinear-bayesian-smoothing-problems-at-the-siam-conference-on-mathematics-of-data-science-mds26-salt-lake-city",
           title: 'I gave a minisymposium talk on our work Inference-Oriented Model Reduction for Nonlinear...',
           description: "",
-          section: "News",},{
+          section: "News",},{id: "projects-inference-oriented-model-reduction-for-nonlinear-bayesian-smoothing-problems",
+          title: 'Inference-Oriented Model Reduction for Nonlinear Bayesian Smoothing Problems',
+          description: "Inferring the initial condition of a nonlinear dynamical system from noisy observations requires many costly forward simulations. We use the likelihood-informed subspace to build a low-dimensional dynamical system that cheaply approximates the forward model, making inference tractable for large-scale systems.",
+          section: "Projects",handler: () => {
+              window.location.href = "/research/inference-oriented-model-reduction/";
+            },},{id: "projects-an-enhanced-generalised-emulation-framework-for-the-lorenz-96-inverse-problem",
+          title: 'An Enhanced Generalised Emulation Framework for the Lorenz-96 Inverse Problem',
+          description: "A hybrid emulator that combines physics-based multiscale modeling with Gaussian process surrogates to accelerate MCMC inference in the chaotic Lorenz-96 model.",
+          section: "Projects",handler: () => {
+              window.location.href = "/research/lorenz96-emulation/";
+            },},{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
