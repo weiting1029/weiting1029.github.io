@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Gave a minisymposium talk on _Inference-Oriented Model Reduction for Nonlinear Bayesian Smoothing Problems_ at the SIAM Conference on Mathematics of Data Science (MDS26), Salt Lake City.
+I gave a minisymposium talk on _Inference-Oriented Model Reduction for Nonlinear Bayesian Smoothing Problems_ at the SIAM Conference on Mathematics of Data Science (MDS26), Salt Lake City.
