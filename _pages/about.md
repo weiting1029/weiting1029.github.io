@@ -24,9 +24,9 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a Ph.D. student in Machine Learning at [Georgia Tech](https://www.gatech.edu/) in the [School of Computational Science and Engineering](https://cse.gatech.edu/), advised by [Prof. Elizabeth Qian](https://www.elizabethqian.com/). My research develops scalable and robust uncertainty quantification methods for large-scale physical systems, drawing on computational mathematics, statistics, and machine learning.
+I am a Ph.D. student in Machine Learning at [Georgia Tech](https://www.gatech.edu/) in the [School of Computational Science and Engineering](https://cse.gatech.edu/), advised by [Prof. Elizabeth Qian](https://www.elizabethqian.com/). My research focuses on developping scalable and robust uncertainty quantification methods for large-scale physical systems using tools from computational mathematics, statistics, and machine learning.
 
-My research interests include:
+My specific research interests include:
 
 - **Uncertainty quantification:** Bayesian inference and conformal prediction
 - **Scalable computation:** dimension reduction, reduced-order modeling, and transport-based sampling
