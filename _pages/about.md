@@ -3,7 +3,7 @@ layout: about
 title: about
 tab_title: about | Weiting Yi # text shown in the browser tab for this page
 permalink: /
-# Shown next to the name at the top of the page (HTML; each <span> is one item, separated by a dot).
+# Shown next to the name at the top of the page, after a vertical bar (HTML; each <span> is one line).
 title_note: >
   <span>Ph.D. Student at Georgia Tech</span>
   <span><a href="mailto:wyi36@gatech.edu">wyi36@gatech.edu</a></span>

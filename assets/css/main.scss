@@ -224,7 +224,7 @@
   }
 }
 
-// Homepage title row: name, then title_note (position · email) on the same line.
+// Homepage title row: name | pink bar | two-line block (position, email).
 .post-header:has(> .title-row) {
   margin-bottom: 1.75rem; // space between the name row and the bio
   .desc:empty {
@@ -234,9 +234,9 @@
 .post-header .title-row {
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
+  align-items: center;
   column-gap: 1.25rem;
-  row-gap: 0.25rem;
+  row-gap: 0.5rem;
   .post-title {
     margin-bottom: 0;
   }
@@ -244,14 +244,13 @@
     font-family: inherit;
     font-weight: 300;
     font-size: 0.9rem;
-    line-height: 1.4;
+    line-height: 1.45;
     min-width: 0; // may shrink and wrap on narrow screens
     overflow-wrap: anywhere;
-    // One row, items separated by a dot.
-    span + span::before {
-      content: "·";
-      margin: 0 0.5rem 0 0.25rem; // the source's space between items adds the rest on the left
-      color: var(--global-text-color-light);
+    border-left: 2px solid var(--global-theme-color); // the vertical separator
+    padding-left: 1rem;
+    span {
+      display: block; // one item per line
     }
     a {
       color: var(--global-text-color);
@@ -263,7 +262,7 @@
   }
 }
 
-// On phones: name on the first line, position · email on the second.
+// On phones: the name on top, the block (with its bar) below it.
 @media (max-width: 575.98px) {
   .post-header .title-row {
     flex-direction: column;
