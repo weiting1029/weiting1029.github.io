@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I gave a contributed talk on _Inference-Oriented Model Reduction for Nonlinear Bayesian Smoothing Problems_ at Young Mathematicians in Model Order Reduction, Virginia Tech.
+I will give a contributed talk on Inference-Oriented Model Reduction for Nonlinear Bayesian Smoothing Problems at [Young Mathematicians in Model Order Reduction](https://seminar.math.vt.edu/ymmor/), Virginia Tech.

@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I gave a contributed talk on _Inference-Oriented Model Reduction for Nonlinear Bayesian Smoothing Problems_ at the Maths4DL Summer School, University of Cambridge.
+I will give a contributed talk on Inference-Oriented Model Reduction for Nonlinear Bayesian Smoothing Problems at the [Maths4DL Summer School](https://maths4dl.github.io/summerSchool/), University of Cambridge.
