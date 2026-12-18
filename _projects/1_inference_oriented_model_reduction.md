@@ -5,26 +5,24 @@ description: Inferring the initial condition of a nonlinear dynamical system fro
 label: Ph.D. research
 featured: true # highlighted card at the top of its research area
 card_meta:
-  - prefix: With
+  - prefix: Joint work with
     text: Prof. Elizabeth Qian
     url: https://www.elizabethqian.com/
-  - prefix: Submitted to
-    text: _Inverse Problems_
-    url: https://iopscience.iop.org/journal/0266-5611
-  - text: Selected talks →
-    url: /research/inference-oriented-model-reduction/#selected-talks
+  - text: arXiv preprint ↗
+    url: https://arxiv.org/abs/2612.27456
+    badge: true # shown as a highlighted pill
 # img: assets/img/projects/inference-oriented.png   # optional card image
 importance: 1 # order within its research area: 1 comes first
 category: Reduced-Order Modeling for Bayesian Inverse Problems
 permalink: /research/inference-oriented-model-reduction/
 ---
 
-In collaboration with [Prof. Elizabeth Qian](https://www.elizabethqian.com/)
+Joint work with [Prof. Elizabeth Qian](https://www.elizabethqian.com/)
 {: .project-meta}
 
 **Keywords:** Bayesian Inference · Reduced-Order Modeling · Data Assimilation
 
-**Paper:** submitted to [_Inverse Problems_](https://iopscience.iop.org/journal/0266-5611).
+**Paper:** preprint, [arXiv:2612.27456](https://arxiv.org/abs/2612.27456).
 
 **Selected talks:**
 {: #selected-talks}

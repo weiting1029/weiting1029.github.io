@@ -4,7 +4,8 @@
   - label           -> small line above the title
   - card_meta       -> list of {prefix, text, url} shown as a compact row under the summary;
                        "prefix" (e.g. "With") goes in front of "text", inside the same link;
-                       "text" may use Markdown, e.g. _Journal Name_ for italics
+                       "text" may use Markdown, e.g. _Journal Name_ for italics;
+                       "badge: true" shows the item as a highlighted pill
   The title's link covers the whole card, so clicking anywhere opens the
   project page; links in the meta row sit above it and stay clickable.
 {% endcomment %}
@@ -21,7 +22,7 @@
       {% if project.card_meta %}
         <p class="card-meta">
           {% for item in project.card_meta %}
-            {% if item.url %}<a href="{{ item.url | relative_url }}">{% if item.prefix %}{{ item.prefix }} {% endif %}{{ item.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}</a>{% else %}<span>{% if item.prefix %}{{ item.prefix }} {% endif %}{{ item.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}</span>{% endif %}{% unless forloop.last %}<span class="sep">·</span>{% endunless %}
+            {% if item.url %}<a href="{{ item.url | relative_url }}"{% if item.badge %} class="meta-badge"{% endif %}>{% if item.prefix %}{{ item.prefix }} {% endif %}{{ item.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}</a>{% else %}<span>{% if item.prefix %}{{ item.prefix }} {% endif %}{{ item.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}</span>{% endif %}{% unless forloop.last %}<span class="sep">·</span>{% endunless %}
           {% endfor %}
         </p>
       {% endif %}

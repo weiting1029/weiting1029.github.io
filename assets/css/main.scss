@@ -171,6 +171,19 @@
     .sep {
       color: var(--global-text-color-light);
     }
+    // Highlighted item, e.g. "arXiv preprint ↗".
+    a.meta-badge {
+      display: inline-block;
+      padding: 0.05rem 0.6rem;
+      border: 1px solid var(--global-theme-color);
+      border-radius: 999px;
+      font-weight: 400;
+      &:hover {
+        background: var(--global-theme-color);
+        color: var(--global-hover-text-color);
+        text-decoration: none;
+      }
+    }
     .sep {
       margin: 0 0.45rem;
     }
