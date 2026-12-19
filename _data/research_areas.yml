@@ -4,4 +4,6 @@
 # before a list.
 - name: Reduced-Order Modeling for Bayesian Inverse Problems
   intro: |
-    Bayesian inference for nonlinear dynamical systems is often limited by high-dimensional parameter spaces and expensive forward simulations. I develop reduced-order and surrogate modeling methods that make MCMC-based inference tractable for high-dimensional systems.
+    **Bayesian state and parameter estimation** in dynamical systems can be formulated as Bayesian inverse problems, where the forward operator evaluation typically involves simulating the underlying dynamical system. For large-scale nonlinear systems, Bayesian inference is often **computationally prohibitive**, because posterior distributions generally do not admit closed-form expressions and sampling-based inference methods such as Markov chain Monte Carlo (MCMC) require repeated forward simulations.
+
+    My research focuses on developing **cheap surrogate models** to replace expensive forward simulations in Bayesian inference algorithms. Specifically, my work spans [projection-based model reduction](/research/inference-oriented-model-reduction/) and [data-driven closure modeling](/research/lorenz96-emulation/), with my current focus on the former.

@@ -1,0 +1,6 @@
+# "Technical notes & reports" at the bottom of the research page, in display order.
+# "meta" is the gray line under the title; "pdf" adds a pink "PDF ↗" link after it.
+- title: "Scalable Bayesian Filtering: Measure Transport, Dimension Reduction, and Surrogate Modeling"
+  meta: Ph.D. Qualifying Exam Report
+  pdf: /assets/pdf/qual_report.pdf
+  description: A literature review of computational approaches to scalable Bayesian filtering.

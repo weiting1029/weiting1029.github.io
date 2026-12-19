@@ -102,8 +102,11 @@
 .projects {
   h2.category {
     color: var(--global-text-color);
-    font-weight: 400;
+    font-weight: 500;
     text-align: left;
+    border-bottom: 0;
+    padding-bottom: 0;
+    margin-bottom: 24px; // space before the intro paragraph
   }
   .area-intro {
     margin-bottom: 1.25rem;
@@ -119,6 +122,34 @@
   }
   .col {
     padding-bottom: 1rem;
+  }
+  // "Technical notes & reports": plain entries, no card.
+  .report {
+    margin-bottom: 1.25rem;
+    p {
+      margin-bottom: 0.25rem;
+    }
+    .report-title {
+      font-weight: 600;
+      color: var(--global-text-color);
+    }
+    .report-meta {
+      font-size: 0.85rem;
+      color: var(--global-text-color-light);
+      .sep {
+        margin: 0 0.4rem;
+      }
+      a {
+        color: var(--global-theme-color);
+        &:hover {
+          text-decoration: underline;
+        }
+      }
+    }
+    .report-text {
+      font-weight: 300;
+      color: var(--global-text-color);
+    }
   }
   .card {
     box-shadow: none;

@@ -4,6 +4,7 @@ title: research
 permalink: /research/
 nav: true
 nav_order: 3
+hide_header: true # no "research" title at the top
 ---
 
 <!--
@@ -20,6 +21,7 @@ How this page works:
   more projects.
 - A project's "category" must match an area's "name"; "importance" orders
   projects within an area (1 comes first).
+- "Technical notes & reports" at the bottom come from _data/reports.yml.
 -->
 
 <div class="projects">
@@ -53,4 +55,17 @@ How this page works:
     {% endif %}
   {% endfor %}
 {% endfor %}
+
+{% if site.data.reports %}
+  <a id="technical-notes-and-reports" href=".#technical-notes-and-reports">
+    <h2 class="category">Technical Notes &amp; Reports</h2>
+  </a>
+  {% for report in site.data.reports %}
+    <div class="report">
+      <p class="report-title">{{ report.title }}</p>
+      <p class="report-meta">{{ report.meta }}{% if report.pdf %}<span class="sep">·</span><a href="{{ report.pdf | relative_url }}" target="_blank" rel="noopener">PDF ↗</a>{% endif %}</p>
+      {% if report.description %}<p class="report-text">{{ report.description }}</p>{% endif %}
+    </div>
+  {% endfor %}
+{% endif %}
 </div>
